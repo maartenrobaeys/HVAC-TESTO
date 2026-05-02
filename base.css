@@ -1,0 +1,180 @@
+
+@import url(https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+:root {
+  /* Content layers */
+  --z-content-low: 10; /* Minor elevated content */
+  --z-content: 20; /* Standard elevated content */
+  --z-content-high: 30; /* Important content that needs prominence */
+
+  /* Navigation layers */
+  --z-nav-low: 100; /* Secondary navigation components */
+  --z-nav: 200; /* Primary navigation bars */
+  --z-nav-sticky: 300; /* Sticky navigation elements */
+
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-7: 1.75rem;
+  --spacing-8: 2rem;
+  --spacing-9: 2.25rem;
+  --spacing-10: 2.5rem;
+  --spacing-11: 2.75rem;
+  --spacing-12: 3rem;
+  --spacing-13: 3.25rem;
+  --spacing-14: 3.5rem;
+  --spacing-15: 3.75rem;
+  --spacing-16: 4rem;
+  --spacing-17: 4.25rem;
+  --spacing-18: 4.5rem;
+  --spacing-19: 4.75rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  /* DARK MODE ONLY - Defaulting to a dark, technical interface */
+  
+  /* Backgrounds: Deep, cool greys resembling industrial plastic and metal */
+  --background: hsl(210 14% 9%); /* Very dark gunmetal */
+  --foreground: hsl(210 20% 90%); /* Off-white for readability */
+
+  /* Surfaces: Slightly lighter, distinct panels */
+  --surface: hsl(210 12% 14%);
+  --surface-foreground: hsl(210 20% 90%);
+  
+  /* Sidebar/Navigation: Distinct technical area */
+  --sidebar: hsl(210 15% 7%);
+  --sidebar-foreground: hsl(210 10% 70%);
+
+  /* Cards: The main data containers */
+  --card: hsl(210 12% 14%);
+  --card-foreground: hsl(210 20% 90%);
+
+  /* Popups/Modals */
+  --popup: hsl(210 10% 18%);
+  --popup-foreground: hsl(0 0% 100%);
+
+  /* Primary: "Safety Orange" - High visibility for primary actions */
+  --primary: hsl(25 95% 55%);
+  --primary-foreground: hsl(25 10% 5%);
+
+  /* Secondary: "Steel Blue" - For secondary actions/info */
+  --secondary: hsl(200 60% 45%);
+  --secondary-foreground: hsl(200 10% 95%);
+
+  /* Accent: "Laser Green" - For active states, toggles, success indicators */
+  --accent: hsl(145 75% 45%);
+  --accent-foreground: hsl(145 10% 5%);
+
+  /* Muted: For labels, inactive data */
+  --muted: hsl(210 10% 25%);
+  --muted-foreground: hsl(210 10% 60%);
+
+  /* Status Colors: High contrast, standard industrial indicators */
+  --success: hsl(145 75% 45%);
+  --success-foreground: hsl(145 10% 5%);
+  
+  --error: hsl(0 85% 60%);
+  --error-foreground: hsl(0 10% 5%);
+  
+  --warning: hsl(45 95% 55%);
+  --warning-foreground: hsl(45 10% 5%);
+  
+  --info: hsl(200 80% 60%);
+  --info-foreground: hsl(200 10% 5%);
+  --info-hover: hsl(200 80% 70%);
+  --info-active: hsl(200 80% 50%);
+
+  /* Borders: Thick and distinct */
+  --border: hsl(210 10% 25%);
+
+  /* Font Families */
+  /* 'Chakra Petch' for a technical, futuristic/industrial header feel */
+  /* 'JetBrains Mono' for precise data reading */
+  --font-family-base: 'Chakra Petch', sans-serif;
+  --font-family-heading: 'Chakra Petch', sans-serif;
+  --font-family-monospace: 'JetBrains Mono', monospace;
+  --font-family-cursive: 'Courier New', monospace; /* Fallback, rarely used */
+
+  /* Border Radius: ZERO. Industrial precision. */
+  --radius-sm: 0px;
+  --radius: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-full: 0px; 
+
+  /* Shadows: Minimal, hard shadows for depth without softness */
+  --shadow: 2px 2px 0px 0px rgba(0, 0, 0, 0.5);
+  --shadow-md: 4px 4px 0px 0px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 6px 6px 0px 0px rgba(0, 0, 0, 0.6);
+  --shadow-focus: 0 0 0 2px var(--primary);
+
+  /* Animation: Snappy, mechanical transitions */
+  --animation-duration-fast: 100ms;
+  --animation-duration-normal: 200ms;
+  --animation-duration-slow: 350ms;
+
+  /* Chart Colors: High contrast against dark background */
+  --chart-color-1: hsl(25 95% 55%);  /* Safety Orange */
+  --chart-color-2: hsl(200 60% 45%); /* Steel Blue */
+  --chart-color-3: hsl(145 75% 45%); /* Laser Green */
+  --chart-color-4: hsl(280 60% 60%); /* Electric Purple */
+  --chart-color-5: hsl(0 85% 60%);   /* Alert Red */
+}
+
+.dark {
+  /* The design is natively dark mode, so no overrides needed here. */
+}
+@layer base {
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-family-base);
+  }
+
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  th, td {
+    display: table-cell!important;
+  }
+}
+.rbc-month-view {
+  overflow: visible !important;
+}
